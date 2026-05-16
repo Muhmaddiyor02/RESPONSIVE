@@ -1,0 +1,384 @@
+@import url(../CSS/global.css);
+@import url(../CSS/header.css);
+@import url(../CSS/root.css);
+
+
+
+
+h2{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+color: white;
+}
+.section{
+    background-color: var(--bg-color);
+}
+h1{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 56px;
+color: white;
+
+}
+.rgb{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 32px;
+color: white;
+
+}
+span{
+    color: var(--kook);
+}
+.lorem{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+color: white;
+
+}
+.sec-btn{
+    width: 176px;
+height: 45px;
+background-color: var(--kook);
+color: black;
+border: none;
+border-radius: 40px;
+font-size: 16px;
+
+
+}
+.father-sec{
+    display: flex;
+    align-items: center;
+    justify-content:  space-between;
+}
+.dv{
+    display: flex;
+    
+    flex-direction: column;
+    gap: 10px;
+}
+.dv2{
+    display: flex;
+    padding-top: 10px;
+    flex-direction: column;
+    gap: 1px;
+}
+.for-logos{
+    padding-top: 10px;
+}
+.sec-btn{
+  margin-top: 15px;
+}
+
+
+
+
+
+.burger{
+    width: 31px;
+    height: 32px;
+    display: none;
+}
+
+@media only screen and (max-width:1300px) {
+    
+
+
+
+h2{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+color: white;
+}
+.section{
+    background-color: var(--bg-color);
+}
+h1{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 49px;
+color: white;
+
+}
+.rgb{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 28px;
+color: white;
+
+}
+span{
+    color: var(--kook);
+}
+.lorem{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+color: white;
+
+}
+.sec-btn{
+    width: 155px;
+height: 38px;
+background-color: var(--kook);
+color: black;
+border: none;
+border-radius: 40px;
+font-size: 16px;
+
+
+}
+.father-sec{
+    display: flex;
+    align-items: center;
+    justify-content:  space-between;
+}
+.dv{
+    display: flex;
+    
+    flex-direction: column;
+    gap: 10px;
+}
+.dv2{
+    display: flex;
+    padding-top: 10px;
+    flex-direction: column;
+    gap: 1px;
+}
+.for-logos{
+    padding-top: 10px;
+}
+.sec-btn{
+  margin-top: 15px;
+}
+.boss-img{
+    width: 358px;
+height: 434px;
+
+
+}
+}
+@media only screen and (max-width:990px) {
+ .container{
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+ }
+ 
+ 
+ 
+    .burger{
+    width: 31px;
+    height: 32px;
+    display: block;
+} 
+
+
+.father-sec{
+display: flex;
+flex-direction: column;
+align-items: start;
+justify-content: start;
+}
+.baby-sec{
+    margin: 0 auto;
+}
+
+
+h2{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 22px;
+color: white;
+}
+.section{
+    background-color: var(--bg-color);
+}
+h1{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 49px;
+color: white;
+
+}
+.rgb{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 28px;
+color: white;
+
+}
+span{
+    color: var(--kook);
+}
+.lorem{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+color: white;
+
+}
+.sec-btn{
+    width: 155px;
+height: 38px;
+background-color: var(--kook);
+color: black;
+border: none;
+border-radius: 40px;
+font-size: 16px;
+
+
+}
+.father-sec{
+    display: flex;
+    flex-direction: column;
+   padding-top: 300px;
+
+}
+.dv{
+    display: flex;
+    
+    flex-direction: column;
+    gap: 10px;
+}
+.dv2{
+    display: flex;
+    padding-top: 10px;
+    flex-direction: column;
+    gap: 1px;
+}
+.for-logos{
+    padding-top: 10px;
+}
+.sec-btn{
+  margin-top: 15px;
+}
+.boss-img{
+    width: 437px;
+height: 652px;
+padding-top: 150px;
+
+}
+}
+@media only screen and (max-width:490px) {
+ .container{
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+ }
+ 
+ 
+ 
+    .burger{
+    width: 31px;
+    height: 32px;
+    display: block;
+} 
+
+
+.father-sec{
+display: flex;
+flex-direction: column;
+align-items: start;
+justify-content: start;
+}
+.baby-sec{
+    margin: 0 auto;
+}
+
+
+h2{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: white;
+}
+.section{
+    background-color: var(--bg-color);
+}
+h1{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+color: white;
+
+}
+.rgb{
+    font-family: Poppins;
+font-weight: 700;
+font-style: Bold;
+font-size: 20px;
+color: white;
+
+}
+span{
+    color: var(--kook);
+}
+.lorem{
+    font-family: Poppins;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+color: white;
+
+}
+.sec-btn{
+    width: 141px;
+height: 34px;
+background-color: var(--kook);
+color: black;
+border: none;
+border-radius: 40px;
+font-size: 16px;
+
+
+}
+.father-sec{
+    display: flex;
+    flex-direction: column;
+   padding-top: 28px;
+
+}
+.dv{
+    display: flex;
+    
+    flex-direction: column;
+    gap: 10px;
+}
+.dv2{
+    display: flex;
+    padding-top: 10px;
+    flex-direction: column;
+    gap: 1px;
+}
+.for-logos{
+    padding-top: 10px;
+}
+.sec-btn{
+  margin-top: 15px;
+}
+.boss-img{
+    width: 203px;
+height: 351px;
+padding-top: 100px;
+
+}
+}
